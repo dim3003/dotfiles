@@ -3,6 +3,9 @@
 ------------------
 
 -- See https://wiki.hypr.land/Configuring/Monitors/
+hl.monitor({ output = "eDP-1",    mode = "1920x1080@60", position = "0x0",    scale = 1.5 })
+hl.monitor({ output = "DVI-I-2",  mode = "2560x1440@60", position = "1280x0", scale = 1.0 }) -- BenQ, middle
+hl.monitor({ output = "DVI-I-1",  mode = "1920x1080@60", position = "3840x0", scale = 1.0 }) -- Acer, right
 
 ---------------------
 ---- MY PROGRAMS ----
