@@ -2,11 +2,6 @@
 ---- MONITORS ----
 ------------------
 
--- See https://wiki.hypr.land/Configuring/Monitors/
-hl.monitor({ output = "eDP-1",    mode = "1920x1080@60", position = "0x0",    scale = 1.5 })
-hl.monitor({ output = "DVI-I-2",  mode = "2560x1440@60", position = "1280x0", scale = 1.0 }) -- BenQ, middle
-hl.monitor({ output = "DVI-I-1",  mode = "1920x1080@60", position = "3840x0", scale = 1.0 }) -- Acer, right
-
 ---------------------
 ---- MY PROGRAMS ----
 ---------------------
@@ -52,17 +47,6 @@ hl.env("HYPRCURSOR_SIZE", "24")
 -- See https://wiki.hypr.land/Configuring/Permissions/
 -- Please note permission changes here require a Hyprland restart and are not applied on-the-fly
 -- for security reasons
-
--- hl.config({
---   ecosystem = {
---     enforce_permissions = true,
---   },
--- })
-
--- hl.permission("/usr/(bin|local/bin)/grim", "screencopy", "allow")
--- hl.permission("/usr/(lib|libexec|lib64)/xdg-desktop-portal-hyprland", "screencopy", "allow")
--- hl.permission("/usr/(bin|local/bin)/hyprpm", "plugin", "allow")
-
 
 -----------------------
 ---- LOOK AND FEEL ----
