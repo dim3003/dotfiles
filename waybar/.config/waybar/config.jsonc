@@ -49,7 +49,7 @@
   },
   "bluetooth": {
     "format": "\udb80\udcaf",
-    "format-connected": "\udb80\uf295 {device_alias}",
+    "format-connected": "\udb80\udcaf {device_alias}",
     "format-off": "\udb80\uf296",
     "on-click": "blueman-manager",
     "tooltip-format": "{controller_alias}\t{controller_address}",
