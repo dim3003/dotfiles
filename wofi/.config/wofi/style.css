@@ -1,0 +1,166 @@
+@define-color black       #000000;
+@define-color black-rgb   rgb(0, 0, 0);
+@define-color gray0       #111111;
+@define-color gray0-rgb   rgb(17, 17, 17);
+@define-color gray1       #1a1a1a;
+@define-color gray1-rgb   rgb(26, 26, 26);
+@define-color gray2       #222222;
+@define-color gray2-rgb   rgb(34, 34, 34);
+@define-color gray3       #2a2a2a;
+@define-color gray3-rgb   rgb(42, 42, 42);
+@define-color gray4       #333333;
+@define-color gray4-rgb   rgb(51, 51, 51);
+@define-color gray5       #555555;
+@define-color gray5-rgb   rgb(85, 85, 85);
+@define-color gray6       #777777;
+@define-color gray6-rgb   rgb(119, 119, 119);
+@define-color gray7       #999999;
+@define-color gray7-rgb   rgb(153, 153, 153);
+@define-color gray8       #bbbbbb;
+@define-color gray8-rgb   rgb(187, 187, 187);
+@define-color gray9       #dddddd;
+@define-color gray9-rgb   rgb(221, 221, 221);
+@define-color white       #ffffff;
+@define-color white-rgb   rgb(255, 255, 255);
+
+/* Keep your old variable names as grayscale mappings */
+@define-color rosewater   @gray9;
+@define-color rosewater-rgb @gray9-rgb;
+@define-color flamingo    @gray8;
+@define-color flamingo-rgb @gray8-rgb;
+@define-color pink        @gray8;
+@define-color pink-rgb    @gray8-rgb;
+@define-color mauve       @gray9;
+@define-color mauve-rgb   @gray9-rgb;
+@define-color red         @gray7;
+@define-color red-rgb     @gray7-rgb;
+@define-color maroon      @gray6;
+@define-color maroon-rgb  @gray6-rgb;
+@define-color peach       @gray5;
+@define-color peach-rgb   @gray5-rgb;
+@define-color yellow      @gray7;
+@define-color yellow-rgb  @gray7-rgb;
+@define-color green       @gray4;
+@define-color green-rgb   @gray4-rgb;
+@define-color teal        @gray3;
+@define-color teal-rgb    @gray3-rgb;
+@define-color sky         @gray7;
+@define-color sky-rgb     @gray7-rgb;
+@define-color sapphire    @gray6;
+@define-color sapphire-rgb @gray6-rgb;
+@define-color blue        @gray2;
+@define-color blue-rgb    @gray2-rgb;
+@define-color lavender    @white;
+@define-color lavender-rgb @white-rgb;
+
+@define-color text        @white;
+@define-color text-rgb    @white-rgb;
+@define-color subtext1    @gray9;
+@define-color subtext1-rgb @gray9-rgb;
+@define-color subtext0    @gray8;
+@define-color subtext0-rgb @gray8-rgb;
+@define-color overlay2    @gray7;
+@define-color overlay2-rgb @gray7-rgb;
+@define-color overlay1    @gray6;
+@define-color overlay1-rgb @gray6-rgb;
+@define-color overlay0    @gray5;
+@define-color overlay0-rgb @gray5-rgb;
+@define-color surface2    @gray4;
+@define-color surface2-rgb @gray4-rgb;
+@define-color surface1    @gray3;
+@define-color surface1-rgb @gray3-rgb;
+@define-color surface0    @gray2;
+@define-color surface0-rgb @gray2-rgb;
+@define-color base        @gray0;
+@define-color base-rgb    @gray0-rgb;
+@define-color mantle      @black;
+@define-color mantle-rgb  @black-rgb;
+@define-color crust       @black;
+@define-color crust-rgb   @black-rgb;
+
+* {
+  font-family: 'CaskaydiaCove Nerd Font', monospace;
+  font-size: 18px;
+}
+
+/* Window */
+window {
+  margin: 0px;
+  padding: 10px;
+  border: 2px solid @lavender;     /* now white */
+  border-radius: 8px;
+  background-color: @base;         /* near-black */
+}
+
+/* Inner Box */
+#inner-box {
+  margin: 5px;
+  padding: 10px;
+  border: none;
+  background-color: @base;
+}
+
+/* Outer Box */
+#outer-box {
+  margin: 5px;
+  padding: 10px;
+  border: none;
+  background-color: @base;
+}
+
+/* Scroll */
+#scroll {
+  margin: 0px;
+  padding: 10px;
+  border: none;
+  background-color: @base;
+}
+
+/* Input */
+#input {
+  margin: 5px 20px;
+  padding: 10px;
+  border: none;
+  border-radius: 0.1em;
+  color: @text;                    /* white */
+  background-color: @base;
+}
+
+#input image {
+  border: none;
+  color: @overlay2;                /* gray instead of red */
+}
+
+#input * {
+  outline: 4px solid @overlay2 !important;   /* gray outline */
+}
+
+/* Text */
+#text {
+  margin: 5px;
+  border: none;
+  color: @text;                    /* white */
+}
+
+#entry {
+  background-color: @base;
+}
+
+#entry arrow {
+  border: none;
+  color: @subtext0;                /* light gray */
+}
+
+/* Selected Entry */
+#entry:selected {
+  border: 0.11em solid @lavender;  /* white border */
+}
+
+#entry:selected #text {
+  color: @white;                   /* keep selected text white */
+}
+
+#entry:drop(active) {
+  background-color: @surface1 !important;    /* dark gray */
+}
+

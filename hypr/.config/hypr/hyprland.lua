@@ -18,17 +18,7 @@ local menu        = "wofi --show drun"
 -- Autostart necessary processes (like notifications daemons, status bars, etc.)
 hl.on("hyprland.start", function ()
     hl.exec_cmd("waybar & swaync & hyprpaper")
-
-    -- Launch apps (force workspace at spawn)
-    hl.exec_cmd('hyprctl dispatch exec "[workspace 1 silent] kitty"')
-    hl.exec_cmd('hyprctl dispatch exec "[workspace 2 silent] flatpak run app.zen_browser.zen"')
-    hl.exec_cmd('hyprctl dispatch exec "[workspace 3 silent] kitty --config ~/.config/kitty/ikhal.conf --title ikhal -e ikhal"')
-    hl.exec_cmd('hyprctl dispatch exec "[workspace 4 silent] spotify-launcher"')
-
-    -- Keep you on ws1
-    hl.exec_cmd("sh -lc 'sleep 2; hyprctl dispatch workspace 1'")
 end)
-
 
 -------------------------------
 ---- ENVIRONMENT VARIABLES ----
@@ -38,7 +28,6 @@ end)
 
 hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
-
 
 -----------------------
 ----- PERMISSIONS -----

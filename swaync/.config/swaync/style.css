@@ -1,0 +1,48 @@
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 14px;
+}
+
+.control-center {
+    background: rgba(0, 0, 0, 0.95);
+    border-radius: 12px;
+    border: 1px solid #333333;
+    padding: 12px;
+}
+
+.notification {
+    background: #000000;
+    border-radius: 10px;
+    border: 1px solid #333333;
+    padding: 12px;
+    margin: 8px;
+}
+
+.notification:hover {
+    background: #111111;
+    border-color: #555555;
+}
+
+.notification-content {
+    color: #ffffff;
+}
+
+.summary {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.body {
+    color: #aaaaaa;
+}
+
+.close-button {
+    background: transparent;
+    color: #888888;
+    border-radius: 50%;
+}
+
+.close-button:hover {
+    background: #222222;
+    color: #ffffff;
+}

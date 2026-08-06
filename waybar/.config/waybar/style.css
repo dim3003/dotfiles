@@ -1,0 +1,101 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", "FiraCode Nerd Font", sans-serif;
+    font-size: 13px;
+    color: #ffffff;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: #000000;
+    border-bottom: 2px solid #2b2b2b;
+    color: #ffffff;
+}
+
+/* Remove default module backgrounds/borders so it stays flat black */
+#workspaces,
+#window,
+#cpu,
+#network,
+#bluetooth,
+#pulseaudio,
+#battery,
+#clock {
+    background-color: transparent;
+    color: #ffffff;
+    padding: 0 10px;
+}
+
+/* Workspaces */
+#workspaces button {
+    color: #888888;
+    background-color: transparent;
+    padding: 0 6px;
+    border: none;
+    border-radius: 0;
+}
+
+#workspaces button.active {
+    color: #ffffff;
+}
+
+#workspaces button:hover {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+/* Window title */
+#window {
+    color: #ffffff;
+    font-weight: 500;
+}
+
+/* CPU */
+#cpu {
+    color: #ffffff;
+}
+
+/* Network */
+#network {
+    color: #ffffff;
+}
+
+/* Bluetooth */
+#bluetooth {
+    color: #ffffff;
+}
+
+/* Pulseaudio */
+#pulseaudio {
+    color: #ffffff;
+}
+
+/* Battery */
+#battery {
+    color: #ffffff;
+}
+
+#battery.warning {
+    color: #cccccc;
+}
+
+#battery.critical {
+    color: #ffffff;
+    background-color: #3a1a1a;
+}
+
+/* Clock */
+#clock {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* Tooltips */
+tooltip {
+    background-color: #000000;
+    border: 1px solid #2b2b2b;
+    color: #ffffff;
+}
+
+tooltip label {
+    color: #ffffff;
+}
