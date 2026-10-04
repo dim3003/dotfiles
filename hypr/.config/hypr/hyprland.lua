@@ -2,19 +2,7 @@
 ---- MONITORS ----
 ------------------
 
-hl.monitor({
-  output = "eDP-1",
-  mode = "1920x1080@60",
-  position = "0x0",
-  scale = 1.5,  -- kept your existing scale, since 1080p on a 13-14" panel benefits from it
-})
-
-hl.monitor({
-  output = "HDMI-A-1",
-  mode = "1920x1080@60",
-  position = "1920x0",
-  scale = 1,
-})
+require("modules.monitors")
 
 ---------------------
 ---- MY PROGRAMS ----
