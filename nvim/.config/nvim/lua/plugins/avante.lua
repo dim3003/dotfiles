@@ -6,6 +6,8 @@ return {
         "nvim-lua/plenary.nvim",
         "MunifTanjim/nui.nvim",
         "nvim-tree/nvim-web-devicons",
+        "ColinKennedy/mega.cmdparse",
+        "ColinKennedy/mega.logging",
     },
     opts = {
         provider = "mistral",
