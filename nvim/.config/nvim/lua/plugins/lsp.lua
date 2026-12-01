@@ -18,6 +18,7 @@ return {
           "cssls",
           "eslint",
           "jsonls",
+          "rust_analyzer",
         },
       })
     end,
@@ -41,7 +42,7 @@ return {
           vim.keymap.set("n", "K", vim.lsp.buf.hover, opts)
           vim.keymap.set("n", "<leader>rn", vim.lsp.buf.rename, opts)
           vim.keymap.set("n", "<leader>ca", vim.lsp.buf.code_action, opts)
-          vim.keymap.set("n", "<leader>d", vim.lsp.diagnostic.open_float, opts)
+          vim.keymap.set("n", "<leader>d", vim.diagnostic.open_float, opts)
           vim.keymap.set("n", "<leader>f", function()
             vim.lsp.buf.format({ async = true })
           end, opts)
@@ -49,7 +50,7 @@ return {
       })
 
       -- Servers that just need default capabilities
-      local servers = { "ts_ls", "html", "cssls", "eslint", "jsonls" }
+      local servers = { "ts_ls", "html", "cssls", "eslint", "jsonls", "rust_analyzer" }
       for _, server in ipairs(servers) do
         vim.lsp.config(server, {
           capabilities = capabilities,
@@ -73,7 +74,7 @@ return {
       })
 
       -- Enable everything once, at the end
-      vim.lsp.enable({ "ts_ls", "html", "cssls", "eslint", "jsonls", "lua_ls" })
+      vim.lsp.enable({ "ts_ls", "html", "cssls", "eslint", "jsonls", "lua_ls", "rust_analyzer"})
     end,
   },
 
